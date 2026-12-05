@@ -43,8 +43,12 @@ finding is credited in an IBM Security Bulletin.
 My PGP key is shared on request once contact is established. Any key I send you
 can be verified out-of-band against this fingerprint:
 
-- **Fingerprint:** `080B 0DC4 BC68 E1D7 BB51 262A FE39 B267 0C33 5E62`
-- **Key type:** RSA 4096, created 2021-07-19
+- **Fingerprint:** `2FB9 DFEA 9203 1BB3 F535 EE4D 4D6C E159 98ED 3BB9`
+- **Key type:** RSA 4096, created 2026-12-05, kept on a YubiKey
+
+The previous key (`080B 0DC4 BC68 E1D7 BB51 262A FE39 B267 0C33 5E62`) was
+replaced on 2026-12-05 and has been revoked: do not use it anymore. A transition
+statement signed by both keys is available on request.
 
 ## How This Blog Is Made
 
